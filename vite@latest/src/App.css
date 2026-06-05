@@ -118,12 +118,24 @@
   margin-top: 32px;
 }
 
+.country-card-link {
+  text-decoration: none;
+  color: inherit;
+}
+
 .country-card {
   border: 1px solid var(--border);
   border-radius: 18px;
   overflow: hidden;
   background: var(--surface);
   box-shadow: var(--shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.country-card-link:hover .country-card {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(79, 70, 229, 0.15);
 }
 
 .country-flag {
@@ -144,6 +156,90 @@
 .country-card-body p {
   margin: 8px 0;
   color: var(--muted);
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 12px;
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  margin-bottom: 24px;
+}
+
+.back-button:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.country-detail-container {
+  display: grid;
+  gap: 32px;
+}
+
+.country-detail-header {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.country-detail-flag {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.country-detail-info h2 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.official-name {
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+.country-detail-body {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.detail-group {
+  padding: 20px;
+  background: #f8f9fd;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.detail-group h3 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: var(--accent);
+}
+
+.detail-group p {
+  margin: 8px 0;
+  color: var(--text);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .country-detail-header {
+    grid-template-columns: 1fr;
+  }
+
+  .country-detail-body {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 720px) {
