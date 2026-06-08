@@ -73,6 +73,7 @@ function Home() {
           type="search"
           value={search}
           onChange={(event) => setSearch(event.target.value)}
+          aria-label="Search countries"
           placeholder="Type a country name..."
           autoComplete="off"
         />

@@ -22,7 +22,7 @@ function Header() {
         </nav>
 
         <div className="header-actions">
-          <button className="theme-toggle" onClick={toggleTheme} aria-pressed={theme === 'dark'}>
+          <button className="theme-toggle" onClick={toggleTheme} aria-pressed={theme === 'dark'} aria-label="Toggle theme">
             {theme === 'light' ? 'Switch to Dark' : 'Switch to Light'}
           </button>
         </div>

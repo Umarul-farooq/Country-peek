@@ -127,3 +127,45 @@ p {
   color: white;
   border-color: transparent;
 }
+
+/* Responsive layout tweaks */
+@media (max-width: 640px) {
+  #root {
+    width: 95%;
+  }
+
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .country-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  }
+
+  .country-detail-header {
+    flex-direction: column;
+  }
+
+  .country-detail-flag {
+    width: 100%;
+    height: auto;
+  }
+
+  .filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* Focus styles for keyboard users */
+button:focus, a:focus, select:focus, input:focus {
+  outline: 3px solid var(--accent-soft);
+  outline-offset: 2px;
+}
