@@ -1,6 +1,10 @@
 import { NavLink } from 'react-router-dom'
+import { useContext } from 'react'
+import { ThemeContext } from '../contexts/ThemeContext'
 
 function Header() {
+  const { theme, toggleTheme } = useContext(ThemeContext)
+
   return (
     <header className="site-header">
       <div className="container header-inner">
@@ -16,6 +20,12 @@ function Header() {
             Favourites
           </NavLink>
         </nav>
+
+        <div className="header-actions">
+          <button className="theme-toggle" onClick={toggleTheme} aria-pressed={theme === 'dark'}>
+            {theme === 'light' ? 'Switch to Dark' : 'Switch to Light'}
+          </button>
+        </div>
       </div>
     </header>
   )
