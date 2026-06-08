@@ -107,3 +107,23 @@ p {
   overflow: hidden;
   box-shadow: var(--shadow);
 }
+
+.country-card-link { display: block; position: relative; }
+
+.fav-button {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  z-index: 10;
+  background: rgba(255,255,255,0.9);
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.fav-button.saved {
+  background: var(--accent);
+  color: white;
+  border-color: transparent;
+}
